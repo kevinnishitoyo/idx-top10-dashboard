@@ -1,0 +1,108 @@
+{
+  "report_date": "2026-11-30",
+  "ranking_source": "yfinance estimate",
+  "universe_size": 46,
+  "min_avg_value_20d": 5000000000,
+  "rows": [
+    {
+      "code": "BBCA",
+      "close": 5950.0,
+      "volume": 398424800,
+      "value": 2370627560000,
+      "avg_value_20d": 1119741403800.0,
+      "daily_change_pct": -0.8333333333333304,
+      "rank": 1,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "BRMS",
+      "close": 320.0,
+      "volume": 5856755400,
+      "value": 1874161728000,
+      "avg_value_20d": 294868890350.0,
+      "daily_change_pct": -1.2345679012345734,
+      "rank": 2,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "BRPT",
+      "close": 770.0,
+      "volume": 1945180400,
+      "value": 1497788908000,
+      "avg_value_20d": 314092150975.0,
+      "daily_change_pct": -2.5316455696202556,
+      "rank": 3,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "BMRI",
+      "close": 4130.0,
+      "volume": 299074600,
+      "value": 1235178098000,
+      "avg_value_20d": 586107219050.0,
+      "daily_change_pct": 2.736318407960203,
+      "rank": 4,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "BBRI",
+      "close": 3070.0,
+      "volume": 352740800,
+      "value": 1082914256000,
+      "avg_value_20d": 719606165650.0,
+      "daily_change_pct": -0.9677419354838679,
+      "rank": 5,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "BUMI",
+      "close": 149.0,
+      "volume": 7160947400,
+      "value": 1066981162600,
+      "avg_value_20d": 381669424775.0,
+      "daily_change_pct": 5.673758865248235,
+      "rank": 6,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "TLKM",
+      "close": 2080.0,
+      "volume": 321447700,
+      "value": 668611216000,
+      "avg_value_20d": 370046198725.0,
+      "daily_change_pct": 1.9607843137254832,
+      "rank": 7,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "ASII",
+      "close": 5750.0,
+      "volume": 74374700,
+      "value": 427654525000,
+      "avg_value_20d": 269808835400.0,
+      "daily_change_pct": 0.0,
+      "rank": 8,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "BBNI",
+      "close": 3670.0,
+      "volume": 112398100,
+      "value": 412501027000,
+      "avg_value_20d": 155491211000.0,
+      "daily_change_pct": 1.6620498614958512,
+      "rank": 9,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "MDKA",
+      "close": 2050.0,
+      "volume": 113392100,
+      "value": 232453805000,
+      "avg_value_20d": 95525069850.0,
+      "daily_change_pct": 10.215053763440851,
+      "rank": 10,
+      "value_source": "yfinance estimate (raw close x volume)"
+    }
+  ]
+}
