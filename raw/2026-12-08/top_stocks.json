@@ -1,0 +1,108 @@
+{
+  "report_date": "2026-12-08",
+  "ranking_source": "yfinance estimate",
+  "universe_size": 46,
+  "min_avg_value_20d": 5000000000,
+  "rows": [
+    {
+      "code": "BBCA",
+      "close": 6050.0,
+      "volume": 75718900,
+      "value": 458099345000,
+      "avg_value_20d": 1064773891625.0,
+      "daily_change_pct": 0.0,
+      "rank": 1,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "BBRI",
+      "close": 3020.0,
+      "volume": 142294200,
+      "value": 429728484000,
+      "avg_value_20d": 686036633300.0,
+      "daily_change_pct": -1.9480519480519431,
+      "rank": 2,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "BMRI",
+      "close": 3960.0,
+      "volume": 88013500,
+      "value": 348533460000,
+      "avg_value_20d": 549360987500.0,
+      "daily_change_pct": 0.0,
+      "rank": 3,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "TLKM",
+      "close": 2110.0,
+      "volume": 103377800,
+      "value": 218127158000,
+      "avg_value_20d": 341452884550.0,
+      "daily_change_pct": 1.4423076923076872,
+      "rank": 4,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "BUMI",
+      "close": 147.0,
+      "volume": 1375562300,
+      "value": 202207658100,
+      "avg_value_20d": 391126272035.0,
+      "daily_change_pct": 2.7972027972027913,
+      "rank": 5,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "BRPT",
+      "close": 690.0,
+      "volume": 274347400,
+      "value": 189299706000,
+      "avg_value_20d": 381294096350.0,
+      "daily_change_pct": -0.7194244604316502,
+      "rank": 6,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "ADRO",
+      "close": 2590.0,
+      "volume": 69543500,
+      "value": 180117665000,
+      "avg_value_20d": 89913874900.0,
+      "daily_change_pct": 0.7782101167315147,
+      "rank": 7,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "BRMS",
+      "close": 304.0,
+      "volume": 570132100,
+      "value": 173320158400,
+      "avg_value_20d": 368672800980.0,
+      "daily_change_pct": 2.0134228187919545,
+      "rank": 8,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "AADI",
+      "close": 9425.0,
+      "volume": 13675100,
+      "value": 128887817500,
+      "avg_value_20d": 151872497875.0,
+      "daily_change_pct": 0.8021390374331583,
+      "rank": 9,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "ANTM",
+      "close": 2760.0,
+      "volume": 34577700,
+      "value": 95434452000,
+      "avg_value_20d": 155394021900.0,
+      "daily_change_pct": -1.4285714285714235,
+      "rank": 10,
+      "value_source": "yfinance estimate (raw close x volume)"
+    }
+  ]
+}
