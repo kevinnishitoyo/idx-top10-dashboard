@@ -45,23 +45,13 @@
       "value_source": "yfinance estimate (raw close x volume)"
     },
     {
-      "code": "BBNI",
-      "close": 3290.0,
-      "volume": 48029700,
-      "value": 158017713000,
-      "avg_value_20d": 121109811550.0,
-      "daily_change_pct": 0.0,
-      "rank": 5,
-      "value_source": "yfinance estimate (raw close x volume)"
-    },
-    {
       "code": "ASII",
       "close": 5525.0,
       "volume": 27486600,
       "value": 151863465000,
       "avg_value_20d": 219982395625.0,
       "daily_change_pct": -0.8968609865470878,
-      "rank": 6,
+      "rank": 5,
       "value_source": "yfinance estimate (raw close x volume)"
     },
     {
@@ -71,7 +61,7 @@
       "value": 146094753000,
       "avg_value_20d": 357187712350.0,
       "daily_change_pct": -0.8333333333333304,
-      "rank": 7,
+      "rank": 6,
       "value_source": "yfinance estimate (raw close x volume)"
     },
     {
@@ -81,7 +71,7 @@
       "value": 131540185600,
       "avg_value_20d": 352214880480.0,
       "daily_change_pct": -1.538461538461533,
-      "rank": 8,
+      "rank": 7,
       "value_source": "yfinance estimate (raw close x volume)"
     },
     {
@@ -91,7 +81,7 @@
       "value": 114782150000,
       "avg_value_20d": 143091147950.0,
       "daily_change_pct": -2.203856749311295,
-      "rank": 9,
+      "rank": 8,
       "value_source": "yfinance estimate (raw close x volume)"
     },
     {
@@ -101,6 +91,16 @@
       "value": 113949540000,
       "avg_value_20d": 361703647975.0,
       "daily_change_pct": -3.2258064516129004,
+      "rank": 9,
+      "value_source": "yfinance estimate (raw close x volume)"
+    },
+    {
+      "code": "GOTO",
+      "close": 23.0,
+      "volume": 4795579100,
+      "value": 110298319300,
+      "avg_value_20d": 124776183840.0,
+      "daily_change_pct": 0.0,
       "rank": 10,
       "value_source": "yfinance estimate (raw close x volume)"
     }
